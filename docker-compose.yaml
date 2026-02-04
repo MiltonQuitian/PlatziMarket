@@ -1,0 +1,14 @@
+services:
+  postgres:
+    image: 'postgres:latest'
+    restart: unless-stopped
+    environment:
+      - 'POSTGRES_DB=platzi_market'
+      - 'POSTGRES_PASSWORD=Milton01'
+      - 'POSTGRES_USER=milton'
+    ports:
+      - '5433:5432'
+    volumes:
+      - pgdata:/data/postgres
+volumes:
+  pgdata:
